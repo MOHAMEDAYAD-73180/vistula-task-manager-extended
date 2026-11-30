@@ -78,8 +78,8 @@ GET /tasks?select=*,categories(name)&category_id=eq.1&completed=eq.false
 
 ## Team Collaboration (Pull Requests)
 
-- **My partner's Pull Request to my repository (statistics page):** PR_LINK_IN_MY_REPO
-- **My Pull Request to my partner's repository (statistics page):** PR_LINK_IN_PARTNER_REPO
+- **My partner's Pull Request to my repository (statistics page, by student 73476):** https://github.com/mohamedayad-73180/vistula-task-manager-extended/pull/1
+- **My Pull Request to my partner's repository (statistics page, by student 73180):** https://github.com/Assil-sediri-73476/vistula-task-manager-extended/pull/1 (file name fixed in https://github.com/Assil-sediri-73476/vistula-task-manager-extended/pull/2)
 
 ## Files
 
